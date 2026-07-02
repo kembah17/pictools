@@ -1,3 +1,5 @@
+'use client';
+
 import Link from "next/link";
 import { tools, articles } from "@/lib/tools-data";
 
